@@ -1,14 +1,12 @@
 # -*- coding: utf-8 -*-
-"""English -> Gujarati query translation, cached permanently.
+"""Translate English questions into Gujarati before searching.
 
-The corpus is overwhelmingly Gujarati.  A dense multilingual model bridges some
-English questions to Gujarati passages, but not reliably for domain concepts
-("atmabuddhi", "the soul leaving the body").  Translating the query and searching
-with both versions attacks that directly instead of tuning channel weights.
+The books are almost all Gujarati. BGE-M3 bridges some English questions on its
+own but falls over on domain words like atmabuddhi. Translating the question and
+searching both versions fixes that properly, rather than fiddling with weights.
 
-Cost is negligible: one small call per *distinct* question, cached forever, so
-repeat traffic is free.  Falls back to a built-in glossary when no API key is
-present, so the system never depends on the network to work at all.
+One API call per new question, cached forever. Falls back to a hand-written
+glossary if there is no key, so it still works offline.
 """
 import json, os, re, sqlite3, urllib.request
 

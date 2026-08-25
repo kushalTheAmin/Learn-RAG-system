@@ -1,17 +1,15 @@
 # -*- coding: utf-8 -*-
-"""Krishna / Girdhar / Govardhan legacy Gujarati font -> Unicode.
+"""Krishna / Girdhar / Govardhan fonts -> Unicode Gujarati.
 
-Keyed on the font's own ASCII glyph names, so the table is stable regardless of
-how the PDF text extractor renders the legacy bytes.
+Keyed on the glyph names inside the font rather than the characters the
+extractor spits out, since those vary.
 
-Three structural rules beyond plain substitution:
-  1. KANO DIGRAPH - some letters are drawn as base glyph + the kano stem glyph
-     ('Icircumflex'). The same glyph alone is the aa-matra, so these are
-     resolved before substitution.
-  2. COMPOSITION  - independent vowels are built as A + matra; the o/au matras
-     are built as kano + e/ai.
-  3. REORDER      - i-matra is stored in visual order (before its consonant) and
-     repha is stored after the cluster. Both move to logical order.
+Three things that are not plain substitution:
+  - some letters are drawn as a base glyph plus the kano stem, and that same
+    stem on its own is the aa-matra, so resolve the pairs first
+  - independent vowels are built as A + matra, and o/au as kano + e/ai
+  - i-matra sits before its consonant and repha after the cluster, both of
+    which have to be moved
 """
 import json, os, re
 

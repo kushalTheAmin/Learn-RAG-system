@@ -1,12 +1,11 @@
 # -*- coding: utf-8 -*-
-"""Shree Lipi Gujarati (SHREE-GUJ*) legacy font -> Unicode Gujarati.
+"""Shree Lipi Gujarati (SHREE-GUJ*) -> Unicode.
 
-Same structural family as the Krishna converter:
-  - some consonants are drawn as <base glyph> + a completer stroke ('$' or '>'),
-    with any matra sitting BETWEEN the two, so the completer is simply dropped;
-  - independent vowels are composed as A + matra;
-  - the o/au matras are composed as kano + e/ai;
-  - i-matra is stored in visual order and repha after the cluster.
+Same shape of problem as the Krishna fonts. The wrinkle here is the completer
+stroke: a bare consonant glyph is the half-form, and a following '$' or '>'
+turns it into the full letter. Matras sit between the two. Getting that
+backwards silently drops viramas, which is how કયારેય happens instead of
+ક્યારેય.
 """
 import re
 

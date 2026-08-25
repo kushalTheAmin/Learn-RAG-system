@@ -1,15 +1,12 @@
 # -*- coding: utf-8 -*-
-"""Answer composition over retrieved passages.
+"""Turns retrieved passages into an answer.
 
-Two rules drive the design, both agreed up front:
+Two rules the prompt enforces:
+  1. only use what the passages say, otherwise admit you don't know
+  2. always cite, so the reader can check instead of trusting
 
-1. Never improvise.  If the retrieved passages do not contain the answer, say so.
-   A fluent wrong answer attributed to Swamiji is worse than no answer.
-2. Always show the source.  The passage is quoted verbatim with its citation, so
-   a reader can check the model rather than trust it.
-
-The LLM is pluggable and optional.  With no API key the system still returns the
-retrieved passages, which is genuinely useful on its own.
+The LLM is optional. Without an API key you still get the passages back, which
+is most of the value anyway.
 """
 import hashlib, json, os, re, sqlite3, time
 

@@ -1,11 +1,10 @@
 # -*- coding: utf-8 -*-
-"""Shree Lipi Devanagari (SHREE-DEV*) legacy font -> Unicode Devanagari.
+"""Shree Lipi Devanagari (SHREE-DEV*) -> Unicode.
 
-Derived from the Sanskrit shlokas quoted in these books, e.g.
+Worked out from the Sanskrit verses quoted in these books:
     JwUmVrVmo@ja§ ~«÷ ^JdmZ² nwéfmoÎm‘:&
-      -> गुणातीतोऽक्षरं ब्रह्म भगवान् पुरुषोत्तमः।
-Same structural rules as the Gujarati tables: completer glyphs, kano+e
-composition for the o-matra, visual-order i-matra, and trailing repha.
+    -> गुणातीतोऽक्षरं ब्रह्म भगवान् पुरुषोत्तमः।
+Same rules as the Gujarati tables.
 """
 import re
 

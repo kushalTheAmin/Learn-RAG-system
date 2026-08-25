@@ -1,14 +1,11 @@
 # -*- coding: utf-8 -*-
-"""Romanized-Gujarati matching.
+"""Matching queries typed in Latin letters against Gujarati text.
 
-The naive approach — transliterate the *query* into Gujarati — is unreliable,
-because casual romanization is ambiguous ("nishkapat", "nishkpat", "niskapat"
-are all the same word).  Gujarati -> Latin, by contrast, is deterministic.
-
-So we transliterate the *corpus* instead, then reduce both sides to a lossy
-"fuzzy key" that collapses the distinctions people spell inconsistently:
-long/short vowels, sh/s, v/w, doubled consonants, dropped inherent 'a'.
-A romanized query and the Gujarati passage then meet in the middle.
+Going Latin -> Gujarati is guesswork: nishkapat, niskapat and nishkpat are all
+the same word. Going Gujarati -> Latin is fixed. So convert the corpus, not the
+query, then squash both sides down to a key that ignores the things people
+spell inconsistently (long vs short vowels, sh/s, v/w, doubled letters, the
+trailing 'a' nobody writes).
 """
 import re
 

@@ -1,5 +1,5 @@
 # -*- coding: utf-8 -*-
-"""Where things live. Override with environment variables for deployment."""
+"""Paths and model names. Override with env vars when deploying."""
 import os
 
 # Source PDFs / audio, and everything derived from them. Keep the corpus OUT of

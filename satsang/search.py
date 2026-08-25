@@ -1,10 +1,14 @@
 # -*- coding: utf-8 -*-
-"""Hybrid retrieval over the satsang corpus.
+"""Search over the converted books.
 
-Dense (BGE-M3) finds meaning across languages — an English question can match a
-Gujarati passage.  BM25 finds exact terms — names, book titles, and the rare
-words dense models blur.  Reciprocal-rank fusion combines them, because on this
-corpus neither alone is reliable: proper nouns need lexical, paraphrases need dense.
+Four ways of matching, combined with reciprocal rank fusion:
+  dense    - BGE-M3 embeddings, good at meaning and across languages
+  bm25     - exact words, good at names and book titles
+  roman    - consonant skeletons, for queries typed in Latin letters
+  substr   - Gujarati substring match, since the language glues words together
+
+None of them works alone. Dense blurs proper nouns, BM25 misses paraphrases,
+and for romanized input both of them drift to the English books.
 """
 import json, math, os, re, collections
 

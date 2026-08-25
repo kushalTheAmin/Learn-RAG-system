@@ -1,15 +1,11 @@
 # -*- coding: utf-8 -*-
-"""Font-aware text extraction for legacy-encoded Gujarati PDFs.
+"""Pull text out of a PDF, one font at a time.
 
-The core problem with plain extract_text(): a page mixes several fonts, and each
-legacy font needs a DIFFERENT byte->Unicode table.  Running Latin or Devanagari
-runs through the Gujarati table is what produced most of the residual garbage.
-
-Here each span is routed by its font name:
-    SHREE-GUJ* / Krishna family  -> the matching legacy Gujarati table
-    SHREE-DEV*                   -> the legacy Devanagari table
-    Latin text fonts             -> passed through untouched
-    symbol fonts                 -> dropped
+A single page mixes Gujarati, Devanagari, English and ornament fonts, and each
+legacy font needs its own byte table. Pushing everything through one table is
+where most of the garbage came from. So look at the font name on each span and
+send it to the right converter, pass real English through untouched, and throw
+away the decorative fonts.
 """
 import re
 
