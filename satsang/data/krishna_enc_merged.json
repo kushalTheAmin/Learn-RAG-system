@@ -1,0 +1,927 @@
+[
+{
+"code": 0,
+"glyph": "space",
+"char": " "
+},
+{
+"code": 0,
+"glyph": "exclam",
+"char": "!"
+},
+{
+"code": 0,
+"glyph": "parenleft",
+"char": "("
+},
+{
+"code": 0,
+"glyph": "parenright",
+"char": ")"
+},
+{
+"code": 0,
+"glyph": "asterisk",
+"char": "*"
+},
+{
+"code": 0,
+"glyph": "comma",
+"char": ","
+},
+{
+"code": 0,
+"glyph": "hyphen",
+"char": "-"
+},
+{
+"code": 0,
+"glyph": "period",
+"char": "."
+},
+{
+"code": 0,
+"glyph": "zero",
+"char": "0"
+},
+{
+"code": 0,
+"glyph": "one",
+"char": "1"
+},
+{
+"code": 0,
+"glyph": "two",
+"char": "2"
+},
+{
+"code": 0,
+"glyph": "three",
+"char": "3"
+},
+{
+"code": 0,
+"glyph": "four",
+"char": "4"
+},
+{
+"code": 0,
+"glyph": "five",
+"char": "5"
+},
+{
+"code": 0,
+"glyph": "six",
+"char": "6"
+},
+{
+"code": 0,
+"glyph": "seven",
+"char": "7"
+},
+{
+"code": 0,
+"glyph": "eight",
+"char": "8"
+},
+{
+"code": 0,
+"glyph": "nine",
+"char": "9"
+},
+{
+"code": 0,
+"glyph": "semicolon",
+"char": ";"
+},
+{
+"code": 0,
+"glyph": "less",
+"char": "<"
+},
+{
+"code": 0,
+"glyph": "question",
+"char": "?"
+},
+{
+"code": 0,
+"glyph": "at",
+"char": "@"
+},
+{
+"code": 0,
+"glyph": "A",
+"char": "A"
+},
+{
+"code": 0,
+"glyph": "B",
+"char": "B"
+},
+{
+"code": 0,
+"glyph": "C",
+"char": "C"
+},
+{
+"code": 0,
+"glyph": "E",
+"char": "E"
+},
+{
+"code": 0,
+"glyph": "F",
+"char": "F"
+},
+{
+"code": 0,
+"glyph": "H",
+"char": "H"
+},
+{
+"code": 0,
+"glyph": "I",
+"char": "I"
+},
+{
+"code": 0,
+"glyph": "J",
+"char": "J"
+},
+{
+"code": 0,
+"glyph": "K",
+"char": "K"
+},
+{
+"code": 0,
+"glyph": "L",
+"char": "L"
+},
+{
+"code": 0,
+"glyph": "M",
+"char": "M"
+},
+{
+"code": 0,
+"glyph": "O",
+"char": "O"
+},
+{
+"code": 0,
+"glyph": "P",
+"char": "P"
+},
+{
+"code": 0,
+"glyph": "Q",
+"char": "Q"
+},
+{
+"code": 0,
+"glyph": "S",
+"char": "S"
+},
+{
+"code": 0,
+"glyph": "T",
+"char": "T"
+},
+{
+"code": 0,
+"glyph": "U",
+"char": "U"
+},
+{
+"code": 0,
+"glyph": "V",
+"char": "V"
+},
+{
+"code": 0,
+"glyph": "W",
+"char": "W"
+},
+{
+"code": 0,
+"glyph": "Y",
+"char": "Y"
+},
+{
+"code": 0,
+"glyph": "Z",
+"char": "Z"
+},
+{
+"code": 0,
+"glyph": "backslash",
+"char": "\\"
+},
+{
+"code": 0,
+"glyph": "asciicircum",
+"char": "^"
+},
+{
+"code": 0,
+"glyph": "underscore",
+"char": "_"
+},
+{
+"code": 0,
+"glyph": "a",
+"char": "a"
+},
+{
+"code": 0,
+"glyph": "b",
+"char": "b"
+},
+{
+"code": 0,
+"glyph": "d",
+"char": "d"
+},
+{
+"code": 0,
+"glyph": "e",
+"char": "e"
+},
+{
+"code": 0,
+"glyph": "f",
+"char": "f"
+},
+{
+"code": 0,
+"glyph": "g",
+"char": "g"
+},
+{
+"code": 0,
+"glyph": "h",
+"char": "h"
+},
+{
+"code": 0,
+"glyph": "i",
+"char": "i"
+},
+{
+"code": 0,
+"glyph": "k",
+"char": "k"
+},
+{
+"code": 0,
+"glyph": "l",
+"char": "l"
+},
+{
+"code": 0,
+"glyph": "o",
+"char": "o"
+},
+{
+"code": 0,
+"glyph": "p",
+"char": "p"
+},
+{
+"code": 0,
+"glyph": "r",
+"char": "r"
+},
+{
+"code": 0,
+"glyph": "u",
+"char": "u"
+},
+{
+"code": 0,
+"glyph": "v",
+"char": "v"
+},
+{
+"code": 0,
+"glyph": "w",
+"char": "w"
+},
+{
+"code": 0,
+"glyph": "x",
+"char": "x"
+},
+{
+"code": 0,
+"glyph": "z",
+"char": "z"
+},
+{
+"code": 0,
+"glyph": "braceleft",
+"char": "{"
+},
+{
+"code": 0,
+"glyph": "ccedilla",
+"char": "\u00e7"
+},
+{
+"code": 0,
+"glyph": "egrave",
+"char": "\u00e8"
+},
+{
+"code": 0,
+"glyph": "oacute",
+"char": "\u00f3"
+},
+{
+"code": 0,
+"glyph": "ocircumflex",
+"char": "\u00f4"
+},
+{
+"code": 0,
+"glyph": "otilde",
+"char": "\u00f5"
+},
+{
+"code": 0,
+"glyph": "ucircumflex",
+"char": "\u00fb"
+},
+{
+"code": 0,
+"glyph": "paragraph",
+"char": "\u00b6"
+},
+{
+"code": 0,
+"glyph": "germandbls",
+"char": "\u00df"
+},
+{
+"code": 0,
+"glyph": "copyright",
+"char": "\u00a9"
+},
+{
+"code": 0,
+"glyph": "trademark",
+"char": "\u2122"
+},
+{
+"code": 0,
+"glyph": "dieresis",
+"char": "\u00a8"
+},
+{
+"code": 0,
+"glyph": "notequal",
+"char": "\u2260"
+},
+{
+"code": 0,
+"glyph": "Oslash",
+"char": "\u00d8"
+},
+{
+"code": 0,
+"glyph": "infinity",
+"char": "\u221e"
+},
+{
+"code": 0,
+"glyph": "plusminus",
+"char": "\u00b1"
+},
+{
+"code": 0,
+"glyph": "lessequal",
+"char": "\u2264"
+},
+{
+"code": 0,
+"glyph": "greaterequal",
+"char": "\u2265"
+},
+{
+"code": 0,
+"glyph": "yen",
+"char": "\u00a5"
+},
+{
+"code": 0,
+"glyph": "mu",
+"char": "\u00b5"
+},
+{
+"code": 0,
+"glyph": "partialdiff",
+"char": "\u2202"
+},
+{
+"code": 0,
+"glyph": "summation",
+"char": "\u2211"
+},
+{
+"code": 0,
+"glyph": "integral",
+"char": "\u222b"
+},
+{
+"code": 0,
+"glyph": "ordmasculine",
+"char": "\u00ba"
+},
+{
+"code": 0,
+"glyph": "Omega",
+"char": "\u2126"
+},
+{
+"code": 0,
+"glyph": "oslash",
+"char": "\u00f8"
+},
+{
+"code": 0,
+"glyph": "questiondown",
+"char": "\u00bf"
+},
+{
+"code": 0,
+"glyph": "logicalnot",
+"char": "\u00ac"
+},
+{
+"code": 0,
+"glyph": "radical",
+"char": "\u221a"
+},
+{
+"code": 0,
+"glyph": "florin",
+"char": "\u0192"
+},
+{
+"code": 0,
+"glyph": "Delta",
+"char": "\u2206"
+},
+{
+"code": 0,
+"glyph": "guillemotleft",
+"char": "\u00ab"
+},
+{
+"code": 0,
+"glyph": "guillemotright",
+"char": "\u00bb"
+},
+{
+"code": 0,
+"glyph": "ellipsis",
+"char": "\u2026"
+},
+{
+"code": 0,
+"glyph": "Agrave",
+"char": "\u00c0"
+},
+{
+"code": 0,
+"glyph": "Atilde",
+"char": "\u00c3"
+},
+{
+"code": 0,
+"glyph": "Otilde",
+"char": "\u00d5"
+},
+{
+"code": 0,
+"glyph": "OE",
+"char": "\u0152"
+},
+{
+"code": 0,
+"glyph": "oe",
+"char": "\u0153"
+},
+{
+"code": 0,
+"glyph": "endash",
+"char": "\u2013"
+},
+{
+"code": 0,
+"glyph": "emdash",
+"char": "\u2014"
+},
+{
+"code": 0,
+"glyph": "quotedblleft",
+"char": "\u201c"
+},
+{
+"code": 0,
+"glyph": "quotedblright",
+"char": "\u201d"
+},
+{
+"code": 0,
+"glyph": "quoteleft",
+"char": "\u2018"
+},
+{
+"code": 0,
+"glyph": "quoteright",
+"char": "\u2019"
+},
+{
+"code": 0,
+"glyph": "divide",
+"char": "\u00f7"
+},
+{
+"code": 0,
+"glyph": "lozenge",
+"char": "\u25ca"
+},
+{
+"code": 0,
+"glyph": "ydieresis",
+"char": "\u00ff"
+},
+{
+"code": 0,
+"glyph": "Ydieresis",
+"char": "\u0178"
+},
+{
+"code": 0,
+"glyph": "fraction",
+"char": "\u2044"
+},
+{
+"code": 0,
+"glyph": "currency",
+"char": "\u00a4"
+},
+{
+"code": 0,
+"glyph": "guilsinglleft",
+"char": "\u2039"
+},
+{
+"code": 0,
+"glyph": "guilsinglright",
+"char": "\u203a"
+},
+{
+"code": 0,
+"glyph": "fi",
+"char": "\ufb01"
+},
+{
+"code": 0,
+"glyph": "fl",
+"char": "\ufb02"
+},
+{
+"code": 0,
+"glyph": "periodcentered",
+"char": "\u00b7"
+},
+{
+"code": 0,
+"glyph": "quotesinglbase",
+"char": "\u201a"
+},
+{
+"code": 0,
+"glyph": "quotedblbase",
+"char": "\u201e"
+},
+{
+"code": 0,
+"glyph": "perthousand",
+"char": "\u2030"
+},
+{
+"code": 0,
+"glyph": "Acircumflex",
+"char": "\u00c2"
+},
+{
+"code": 0,
+"glyph": "Ecircumflex",
+"char": "\u00ca"
+},
+{
+"code": 0,
+"glyph": "Aacute",
+"char": "\u00c1"
+},
+{
+"code": 0,
+"glyph": "Edieresis",
+"char": "\u00cb"
+},
+{
+"code": 0,
+"glyph": "Icircumflex",
+"char": "\u00ce"
+},
+{
+"code": 0,
+"glyph": "Idieresis",
+"char": "\u00cf"
+},
+{
+"code": 0,
+"glyph": "Igrave",
+"char": "\u00cc"
+},
+{
+"code": 0,
+"glyph": "Oacute",
+"char": "\u00d3"
+},
+{
+"code": 0,
+"glyph": "Ocircumflex",
+"char": "\u00d4"
+},
+{
+"code": 0,
+"glyph": "apple",
+"char": "\uf8ff"
+},
+{
+"code": 0,
+"glyph": "Ograve",
+"char": "\u00d2"
+},
+{
+"code": 0,
+"glyph": "Uacute",
+"char": "\u00da"
+},
+{
+"code": 0,
+"glyph": "Ucircumflex",
+"char": "\u00db"
+},
+{
+"code": 0,
+"glyph": "Ugrave",
+"char": "\u00d9"
+},
+{
+"code": 0,
+"glyph": "dotlessi",
+"char": "\u0131"
+},
+{
+"code": 0,
+"glyph": "circumflex",
+"char": "\u02c6"
+},
+{
+"code": 0,
+"glyph": "breve",
+"char": "\u02d8"
+},
+{
+"code": 0,
+"glyph": "dotaccent",
+"char": "\u02d9"
+},
+{
+"code": 0,
+"glyph": "ring",
+"char": "\u02da"
+},
+{
+"code": 0,
+"glyph": "hungarumlaut",
+"char": "\u02dd"
+},
+{
+"code": 0,
+"glyph": "ogonek",
+"char": "\u02db"
+},
+{
+"code": 0,
+"glyph": "caron",
+"char": "\u02c7"
+},
+{
+"code": 0,
+"glyph": "quotedbl",
+"char": "\""
+},
+{
+"code": 0,
+"glyph": "slash",
+"char": "/"
+},
+{
+"code": 0,
+"glyph": "greater",
+"char": ">"
+},
+{
+"code": 0,
+"glyph": "R",
+"char": "R"
+},
+{
+"code": 0,
+"glyph": "t",
+"char": "t"
+},
+{
+"code": 0,
+"glyph": "y",
+"char": "y"
+},
+{
+"code": 0,
+"glyph": "bar",
+"char": "|"
+},
+{
+"code": 0,
+"glyph": "agrave",
+"char": "\u00e0"
+},
+{
+"code": 0,
+"glyph": "edieresis",
+"char": "\u00eb"
+},
+{
+"code": 0,
+"glyph": "udieresis",
+"char": "\u00fc"
+},
+{
+"code": 0,
+"glyph": "degree",
+"char": "\u00b0"
+},
+{
+"code": 0,
+"glyph": "bullet",
+"char": "\u2022"
+},
+{
+"code": 0,
+"glyph": "AE",
+"char": "\u00c6"
+},
+{
+"code": 0,
+"glyph": "pi",
+"char": "\u03c0"
+},
+{
+"code": 0,
+"glyph": "exclamdown",
+"char": "\u00a1"
+},
+{
+"code": 0,
+"glyph": "nbspace",
+"char": "\u00a0"
+},
+{
+"code": 0,
+"glyph": "Egrave",
+"char": "\u00c8"
+},
+{
+"code": 0,
+"glyph": "macron",
+"char": "\u00af"
+},
+{
+"code": 0,
+"glyph": "aacute",
+"char": "\u00e1"
+},
+{
+"code": 0,
+"glyph": "aring",
+"char": "\u00e5"
+},
+{
+"code": 0,
+"glyph": "cent",
+"char": "\u00a2"
+},
+{
+"code": 0,
+"glyph": "section",
+"char": "\u00a7"
+},
+{
+"code": 0,
+"glyph": "ordfeminine",
+"char": "\u00aa"
+},
+{
+"code": 0,
+"glyph": "m",
+"char": "m"
+},
+{
+"code": 0,
+"glyph": "Adieresis",
+"char": "\u00c4"
+},
+{
+"code": 0,
+"glyph": "atilde",
+"char": "\u00e3"
+},
+{
+"code": 0,
+"glyph": "daggerdbl",
+"char": "\u2021"
+},
+{
+"code": 0,
+"glyph": "Iacute",
+"char": "\u00cd"
+},
+{
+"code": 0,
+"glyph": "tilde",
+"char": "\u02dc"
+},
+{
+"code": 0,
+"glyph": "N",
+"char": "N"
+},
+{
+"code": 0,
+"glyph": "asciitilde",
+"char": "~"
+},
+{
+"code": 0,
+"glyph": "eacute",
+"char": "\u00e9"
+},
+{
+"code": 0,
+"glyph": "n",
+"char": "n"
+},
+{
+"code": 0,
+"glyph": "c",
+"char": "c"
+},
+{
+"code": 0,
+"glyph": "Eacute",
+"char": "\u00c9"
+},
+{
+"code": 0,
+"glyph": "Odieresis",
+"char": "\u00d6"
+},
+{
+"code": 0,
+"glyph": "ntilde",
+"char": "\u00f1"
+},
+{
+"code": 0,
+"glyph": "Ntilde",
+"char": "\u00d1"
+},
+{
+"code": 0,
+"glyph": "ecircumflex",
+"char": "\u00ea"
+},
+{
+"code": 0,
+"glyph": "cedilla",
+"char": "\u00b8"
+}
+]

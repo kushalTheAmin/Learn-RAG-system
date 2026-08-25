@@ -1,0 +1,13 @@
+# retrieval + app
+sentence-transformers>=3.0
+numpy>=1.24
+gradio>=4.44          # 5.x needs Python >=3.10
+
+# PDF conversion pipeline
+pymupdf>=1.24
+pypdf>=4.0
+fonttools>=4.50
+pillow>=10.0
+
+# audio transcription (Apple Silicon)
+mlx-whisper>=0.4 ; platform_machine == "arm64"
