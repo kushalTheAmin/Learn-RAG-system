@@ -1,4 +1,8 @@
-# Satsang Search
+# Learn RAG System
+
+Building a RAG (retrieval-augmented generation) search system from scratch,
+using my own Swaminarayan satsang books as the corpus. Notes on what I learned
+are further down.
 
 A search tool for Swaminarayan satsang books. You can ask a question in Gujarati,
 in English, or in Gujarati typed with English letters ("nishkapat bhav shu chhe"),
